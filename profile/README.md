@@ -31,6 +31,7 @@ repositories or by itself approve a GPL dependency, link, or bundle.
 ## Start here
 
 - [Play Atrinik Classic](https://atrinik.org/downloads/)
+- [Get started: play, build, contribute](https://github.com/atrinik/getting-started)
 - [Build Atrinik Classic from source](https://github.com/atrinik/classic)
 - [Follow the next-generation roadmap](https://github.com/atrinik/classic/issues/684)
 - [Discover the world](https://atrinik.org/)
