@@ -16,7 +16,7 @@ Classic remains GPL as distributed. [Tools](https://github.com/atrinik/tools)
 is MIT by default with a GPL-2.0-or-later `map-checker-qt/` exception; historical
 tools tags and releases remain under the terms that applied when published.
 Under the
-[historical MIT provenance registry](https://github.com/atrinik/atrinik/blob/main/docs/PROVENANCE.md),
+[historical MIT provenance registry](https://github.com/atrinik/atrinik/blob/c766e0a4f4f3dc03de8c45ad831ea9d381622bdb/docs/PROVENANCE.md),
 an MIT destination may inspect exact, independently separable material as
 source reference, copy it, migrate or port it, translate or adapt it, or
 relicense it only after the canonical audit proves each selected contribution
@@ -31,8 +31,8 @@ repositories or by itself approve a GPL dependency, link, or bundle.
 ## Start here
 
 - [Play Atrinik Classic](https://atrinik.org/downloads/)
-- [Explore the development workspace](https://github.com/atrinik/atrinik)
-- [Follow the next-generation roadmap](https://github.com/atrinik/atrinik/issues/168)
+- [Build Atrinik Classic from source](https://github.com/atrinik/classic)
+- [Follow the next-generation roadmap](https://github.com/atrinik/classic/issues/684)
 - [Discover the world](https://atrinik.org/)
 
 ## The project
